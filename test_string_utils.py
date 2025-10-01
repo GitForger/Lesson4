@@ -107,4 +107,5 @@ class TestStringUtils:
     def test_delete_symbol_special_characters(self, utils: StringUtils):
         """Тест со специальными символами"""
         assert utils.delete_symbol("hello!world", "!") == "helloworld"
+
         assert utils.delete_symbol("test\nstring", "\n") == "teststring"
